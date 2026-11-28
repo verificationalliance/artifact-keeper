@@ -1,0 +1,9 @@
+{"version": 1, "project": "formal",
+ "modules": ["ArtifactKeeper"],
+ "claims": [
+  {"says": "The model of decide_age_gate_check serves a version exactly when its review is not rejected and it meets the age threshold or has a manual approval whose identity does not differ.", "theorem": "ArtifactKeeper.AgeGate.CheckDecision.serves_iff", "about": "model"},
+  {"says": "Starting from an enabled age-gate policy, any nonempty run of changes each accepted by is_relaxed_by ends enabled, in the same mode, with a minimum age no lower than at the start.", "theorem": "ArtifactKeeper.AgeGate.PolicyRelaxation.allowed_run_never_relaxes", "about": "model"},
+  {"says": "Through any chain of token mints each allowed by the model of mint_repo_ceiling, the last token grants only repositories that the original credential granted.", "theorem": "ArtifactKeeper.Auth.MintRepoCeiling.mint_chain_never_widens", "about": "model"},
+  {"says": "In the model of evaluate_rules, when no earlier rule applies to a request and the next rule does, that rule's action is the result, whatever rules follow it.", "theorem": "ArtifactKeeper.Curation.RuleEvaluation.first_applicable_rule_decides", "about": "model"},
+  {"says": "In the model of the scoped origin-gate memo, if no gate evaluation allows and no caller is a key naming no Remote, no caller in the scope is allowed.", "theorem": "ArtifactKeeper.Proxy.OriginGateMemo.every_refusal_refuses", "about": "model"}
+ ]}
